@@ -18,12 +18,14 @@ layout: compress
 
     {{ content }}
 
+    {% include footer/custom.html %}
+    {% comment %}
     <div class="page__footer">
       <footer>
-        {% include footer/custom.html %}
         {% include footer.html %}
       </footer>
     </div>
+    {% endcomment %}
 
     {% include scripts.html %}
 

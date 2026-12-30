@@ -1,0 +1,6 @@
+{%- comment -%} Lists every file in _talks/, oldest date first, as "title, location, Month Year." {%- endcomment -%}
+<ol>
+{% for talk in site.talks %}
+<li>{{ talk.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}, {{ talk.location }}, {{ talk.date | date: "%B %Y" }}.</li>
+{% endfor %}
+</ol>

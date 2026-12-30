@@ -1,0 +1,9 @@
+{%- comment -%}
+  Line 2: authors
+  Line 3: "journal, year" if venue is set, otherwise "preprint, arXiv:ID" (italic)
+  Line 4: [journal] if doi is set, [preprint] if arxiv is set, [code] if code (a full URL) is set
+{%- endcomment -%}
+{%- assign pub = include.pub -%}
+{{ pub.authors }}<br>
+<em>{% if pub.venue %}{{ pub.venue }}, {{ pub.date | date: "%Y" }}{% else %}preprint, arXiv:{{ pub.arxiv }}{% endif %}</em><br>
+{% if pub.doi %}[<a href="https://doi.org/{{ pub.doi }}">journal</a>] {% endif %}{% if pub.arxiv %}[<a href="https://arxiv.org/abs/{{ pub.arxiv }}">preprint</a>] {% endif %}{% if pub.code %}[<a href="{{ pub.code }}">code</a>]{% endif %}

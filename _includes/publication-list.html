@@ -1,0 +1,7 @@
+{%- comment -%} Lists every file in _publications/, newest date first. {%- endcomment -%}
+<ol>
+{% for pub in site.publications reversed %}
+<li><strong>{{ pub.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</strong><br>
+{% include publication-details.html pub=pub %}</li>
+{% endfor %}
+</ol>

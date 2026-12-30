@@ -2,6 +2,13 @@
 _site/
 .sass-cache/
 
+# Never commit the CV (it contains private contact details)
+cv_*.pdf
+
+# Original camera photos (the cropped one is images/profile.jpg)
+DSCF*
+*.DNG
+
 # Ignore the directory for local files during development
 local/
 

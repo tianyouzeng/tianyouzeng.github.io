@@ -1,0 +1,42 @@
+/* ==========================================================================
+   Open Sans, the default font of the Typora app ("Github" theme).
+   Open Sans 1.10 as shipped with Typora, converted unchanged to WOFF2,
+   in /assets/fonts/ (Apache License 2.0, see OPEN-SANS-LICENSE.txt).
+   A locally installed Open Sans is used first.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local("Open Sans Regular"), local("OpenSans-Regular"),
+       url("../fonts/open-sans-regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Open Sans";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: local("Open Sans Italic"), local("OpenSans-Italic"),
+       url("../fonts/open-sans-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local("Open Sans Bold"), local("OpenSans-Bold"),
+       url("../fonts/open-sans-bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Open Sans";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: local("Open Sans Bold Italic"), local("OpenSans-BoldItalic"),
+       url("../fonts/open-sans-bolditalic.woff2") format("woff2");
+}

@@ -1,0 +1,10 @@
+{%- comment -%} Lists every file in _teaching/, newest date first, grouped by role, as "title, venue, semesters." {%- endcomment -%}
+{% assign roles = site.teaching | reverse | group_by: "role" %}
+{% for role in roles %}
+<p>{{ role.name }}:</p>
+<ul>
+{% for course in role.items %}
+<li>{{ course.title }}, {{ course.venue }}, {{ course.semesters }}.</li>
+{% endfor %}
+</ul>
+{% endfor %}
